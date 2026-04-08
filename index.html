@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+        <nav class="navbar">
+        <h2 class="logo">MyPortfolio</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle">Dark Mode</button>
+        </nav>
+  </header>
+
+  <main>
+        <section id="home" class="home-section">
+        <div class="home-content">
+            <h1>Md. Nahid Al Mamun</h1>
+            <h3 id="typingText"></h3>
+            <p>
+            I am a passionate CSE student interested in web development,
+            programming, and creative problem solving.
+            </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+        </section>
+
+        
+
+
+        <section id="projects" class="projects-section">
+        <h2>My Projects</h2>
+
+            <div class="filter-buttons">
+                <button class="filter-btn" data-category="all">All</button>
+                <button class="filter-btn" data-category="web">Web</button>
+                <button class="filter-btn" data-category="app">App</button>
+                <button class="filter-btn" data-category="design">Design</button>
+            </div>
+
+        <div id="projectContainer" class="project-container"></div>
+        </section>
+
+        
+
+
+        <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter your name">
+            <small id="nameError" class="error"></small>
+
+            <input type="text" id="email" placeholder="Enter your email">
+            <small id="emailError" class="error"></small>
+
+            <input type="text" id="subject" placeholder="Enter subject">
+            <small id="subjectError" class="error"></small>
+
+            <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
+            <small id="messageError" class="error"></small>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="successMessage" class="success"></p>
+        </section>
+        
+    </main>
+
+  <footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+  </footer>
+
+  <button id="scrollTopBtn">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
